@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🐱 Cat Explorer</h1>
+
+        <input type="text" id="searchBox" placeholder="Search for a cat...">
+
+        <div class="buttons">
+            <button onclick="showCat('persian')">Persian</button>
+            <button onclick="showCat('siamese')">Siamese</button>
+            <button onclick="showCat('mainecoon')">Maine Coon</button>
+            <button onclick="randomCat()">🎲 Random</button>
+        </div>
+
+        <div id="catCard" class="card">
+            <h2 id="catName"></h2>
+            <img id="catImage" src="" alt="Cat Image">
+            <p id="catDescription"></p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
